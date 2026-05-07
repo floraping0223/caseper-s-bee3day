@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>荒野小蜂的一天 — 探索自然，擁抱冒險</title>
+  <meta name="description" content="荒野小蜂的一天 — 記錄每一次野外探索的精彩瞬間。藻礁探險、露營趣、腳踏車挑戰，用冒險書寫成長故事。">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo"><span class="bee">🐝</span>荒野小蜂的一天</a>
+    <div class="nav-links">
+      <a href="#activities">活動紀錄</a>
+      <a href="#about">關於我們</a>
+      <a href="#gallery">相片集</a>
+      <a href="#subscribe">聯絡我們</a>
+    </div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="開啟選單">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="關閉選單">&times;</button>
+    <a href="#activities" onclick="closeMobileMenu()">活動紀錄</a>
+    <a href="#about" onclick="closeMobileMenu()">關於我們</a>
+    <a href="#gallery" onclick="closeMobileMenu()">相片集</a>
+    <a href="#subscribe" onclick="closeMobileMenu()">聯絡我們</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="20241020蜂三-觀新藻礁 (1).jpg" alt="藻礁探險背景" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🌿 蜂三團 ─ 自然探索隊</div>
+      <h1>探索自然<br><span>擁抱冒險</span></h1>
+      <p>每一步都是成長，每一次冒險都是故事。荒野小蜂們用雙腳丈量大地，用勇氣擁抱世界。</p>
+      <div class="hero-cta">
+        <a href="#activities" class="btn btn-primary">探索活動 →</a>
+        <a href="#about" class="btn btn-outline">認識我們</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>往下探索</span>
+      <div class="arrow"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE 1 -->
+  <div class="marquee">
+    <div class="marquee-inner">
+      <div class="marquee-item"><span class="dot"></span>探索</div>
+      <div class="marquee-item"><span class="dot"></span>冒險</div>
+      <div class="marquee-item"><span class="dot"></span>成長</div>
+      <div class="marquee-item"><span class="dot"></span>勇氣</div>
+      <div class="marquee-item"><span class="dot"></span>自然</div>
+      <div class="marquee-item"><span class="dot"></span>友誼</div>
+      <div class="marquee-item"><span class="dot"></span>挑戰</div>
+      <div class="marquee-item"><span class="dot"></span>團結</div>
+      <div class="marquee-item"><span class="dot"></span>探索</div>
+      <div class="marquee-item"><span class="dot"></span>冒險</div>
+      <div class="marquee-item"><span class="dot"></span>成長</div>
+      <div class="marquee-item"><span class="dot"></span>勇氣</div>
+      <div class="marquee-item"><span class="dot"></span>自然</div>
+      <div class="marquee-item"><span class="dot"></span>友誼</div>
+      <div class="marquee-item"><span class="dot"></span>挑戰</div>
+      <div class="marquee-item"><span class="dot"></span>團結</div>
+    </div>
+  </div>
+
+  <!-- ACTIVITIES CARDS -->
+  <section class="activities" id="activities">
+    <div class="section-header reveal">
+      <span class="section-tag">Activities</span>
+      <h2 class="section-title">我們的<span>冒險足跡</span></h2>
+    </div>
+    <div class="activities-grid">
+      <!-- Card 1: 藻礁 -->
+      <a href="#detail-reef" class="activity-card reveal" style="transition-delay:0.1s">
+        <div class="activity-card-img">
+          <img src="20241020蜂三-觀新藻礁 (3).jpg" alt="觀新藻礁探險" loading="lazy">
+          <span class="activity-card-overlay">🏖️ 海岸探索</span>
+        </div>
+        <div class="activity-card-body">
+          <div class="date">📅 2024 年 10 月 20 日</div>
+          <h3>觀新藻礁探險</h3>
+          <p>走進千年藻礁的奇幻世界，探索潮間帶的生態秘密，感受大自然鬼斧神工的力量。</p>
+          <span class="card-link">查看詳情 →</span>
+        </div>
+      </a>
+      <!-- Card 2: 露營 -->
+      <a href="#detail-camp" class="activity-card reveal" style="transition-delay:0.2s">
+        <div class="activity-card-img">
+          <img src="20241123-24蜂三-水樂活露營區  (4).jpg" alt="水樂活露營" loading="lazy">
+          <span class="activity-card-overlay">⛺ 野外露營</span>
+        </div>
+        <div class="activity-card-body">
+          <div class="date">📅 2024 年 11 月 23-24 日</div>
+          <h3>水樂活露營趣</h3>
+          <p>搭帳篷、升營火、野炊料理，在星空下度過最難忘的一夜，體驗真正的團隊合作。</p>
+          <span class="card-link">查看詳情 →</span>
+        </div>
+      </a>
+      <!-- Card 3: 腳踏車 -->
+      <a href="#detail-bike" class="activity-card reveal" style="transition-delay:0.3s">
+        <div class="activity-card-img">
+          <img src="20250427蜂三-新屋-新竹腳踏車26km (1).jpg" alt="腳踏車挑戰" loading="lazy">
+          <span class="activity-card-overlay">🚴 長途騎行</span>
+        </div>
+        <div class="activity-card-body">
+          <div class="date">📅 2025 年 4 月 27 日</div>
+          <h3>新竹腳踏車 26km</h3>
+          <p>從新屋出發，一路騎向新竹！26 公里的挑戰之旅，用汗水寫下勇敢的篇章。</p>
+          <span class="card-link">查看詳情 →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- DETAIL: 藻礁 -->
+  <section class="activity-detail" id="detail-reef">
+    <div class="activity-detail-inner">
+      <div class="activity-detail-images reveal-left">
+        <div class="main-img">
+          <img src="20241020蜂三-觀新藻礁 (2).jpg" alt="藻礁探險" loading="lazy">
+        </div>
+        <div class="float-img">
+          <img src="20241020蜂三-觀新藻礁 (5).jpg" alt="藻礁生態" loading="lazy">
+        </div>
+      </div>
+      <div class="activity-detail-text reveal-right">
+        <div class="detail-tag">🏖️ 海岸探索</div>
+        <h2>觀新藻礁探險</h2>
+        <div class="location">📍 桃園觀新藻礁</div>
+        <p>踏上千年歷史的藻礁地形，小蜂們穿上雨鞋，戴上手套，小心翼翼地在潮間帶中穿行。這裡是台灣最珍貴的自然資產之一，每一塊石頭下都藏著生命的奧秘。</p>
+        <div class="highlights">
+          <div class="highlight-item"><span class="icon">🦀</span>潮間帶生態觀察</div>
+          <div class="highlight-item"><span class="icon">🔬</span>環境教育課程</div>
+          <div class="highlight-item"><span class="icon">👣</span>海岸踏查體驗</div>
+        </div>
+        <a href="#gallery" class="btn btn-primary">查看更多照片 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAIL: 露營 -->
+  <section class="activity-detail" id="detail-camp">
+    <div class="activity-detail-inner">
+      <div class="activity-detail-images reveal-left">
+        <div class="main-img">
+          <img src="20241123-24蜂三-水樂活露營區  (6).jpg" alt="露營活動" loading="lazy">
+        </div>
+        <div class="float-img">
+          <img src="20241123-24蜂三-水樂活露營區  (2).jpg" alt="野炊料理" loading="lazy">
+        </div>
+      </div>
+      <div class="activity-detail-text reveal-right">
+        <div class="detail-tag">⛺ 野外露營</div>
+        <h2>水樂活露營趣</h2>
+        <div class="location">📍 水樂活露營區</div>
+        <p>兩天一夜的露營冒險！小蜂們學會了搭帳篷、生火煮飯，在草地上奔跑嬉戲。當夜幕降臨，圍著營火唱歌聊天，這就是最純粹的快樂。</p>
+        <div class="highlights">
+          <div class="highlight-item"><span class="icon">🔥</span>營火晚會</div>
+          <div class="highlight-item"><span class="icon">🍳</span>野炊料理</div>
+          <div class="highlight-item"><span class="icon">⭐</span>星空觀察</div>
+        </div>
+        <a href="#gallery" class="btn btn-primary">查看更多照片 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE 2 -->
+  <div class="marquee marquee-dark">
+    <div class="marquee-inner" style="animation-direction: reverse;">
+      <div class="marquee-item"><span class="dot"></span>每一步都是冒險</div>
+      <div class="marquee-item"><span class="dot"></span>每一天都是成長</div>
+      <div class="marquee-item"><span class="dot"></span>荒野小蜂不怕風雨</div>
+      <div class="marquee-item"><span class="dot"></span>勇敢向前衝</div>
+      <div class="marquee-item"><span class="dot"></span>每一步都是冒險</div>
+      <div class="marquee-item"><span class="dot"></span>每一天都是成長</div>
+      <div class="marquee-item"><span class="dot"></span>荒野小蜂不怕風雨</div>
+      <div class="marquee-item"><span class="dot"></span>勇敢向前衝</div>
+    </div>
+  </div>
+
+  <!-- DETAIL: 腳踏車 -->
+  <section class="activity-detail" id="detail-bike">
+    <div class="activity-detail-inner">
+      <div class="activity-detail-images reveal-left">
+        <div class="main-img">
+          <img src="20250427蜂三-新屋-新竹腳踏車26km (18).jpg" alt="腳踏車挑戰" loading="lazy">
+        </div>
+        <div class="float-img">
+          <img src="20250427蜂三-新屋-新竹腳踏車26km (22).jpg" alt="團隊騎行" loading="lazy">
+        </div>
+      </div>
+      <div class="activity-detail-text reveal-right">
+        <div class="detail-tag">🚴 長途騎行挑戰</div>
+        <h2>新竹腳踏車 26km</h2>
+        <div class="location">📍 新屋 → 新竹</div>
+        <p>26 公里的長征！小蜂們踩著踏板，迎著風，穿越鄉間小路和城市街道。疲憊時互相鼓勵，困難時互相扶持，終點線上的歡呼，是最動人的青春樂章。</p>
+        <div class="highlights">
+          <div class="highlight-item"><span class="icon">🛣️</span>26 公里挑戰</div>
+          <div class="highlight-item"><span class="icon">💪</span>毅力鍛鍊</div>
+          <div class="highlight-item"><span class="icon">🤝</span>團隊互助</div>
+        </div>
+        <a href="#gallery" class="btn btn-primary">查看更多照片 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-content reveal">
+      <blockquote>在荒野中，<br>每隻小蜂都能找到<br><span>自己的翅膀。</span></blockquote>
+      <p>荒野小蜂是一群勇敢的探索者。我們相信，最好的教育在大自然裡。透過藻礁探險、露營體驗、長途騎行，讓孩子們在真實的挑戰中學習成長，在團隊合作中建立友誼，在大自然的懷抱中找到自信與勇氣。</p>
+      <a href="#subscribe" class="btn btn-light">加入小蜂家族 🐝</a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header reveal">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">精彩<span>瞬間回顧</span></h2>
+    </div>
+    <div class="gallery-track-wrapper">
+      <div class="gallery-track">
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (1).jpg" alt="藻礁 1" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (4).jpg" alt="藻礁 4" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (6).jpg" alt="藻礁 6" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (7).jpg" alt="藻礁 7" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (1).jpg" alt="露營 1" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (3).jpg" alt="露營 3" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (5).JPG" alt="露營 5" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (2).jpg" alt="腳踏車 2" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (5).jpg" alt="腳踏車 5" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (9).jpg" alt="腳踏車 9" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (14).jpg" alt="腳踏車 14" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (21).jpg" alt="腳踏車 21" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <!-- Duplicated for seamless loop -->
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (1).jpg" alt="藻礁 1" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (4).jpg" alt="藻礁 4" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (6).jpg" alt="藻礁 6" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241020蜂三-觀新藻礁 (7).jpg" alt="藻礁 7" loading="lazy"><div class="gallery-item-overlay"><span>觀新藻礁探險</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (1).jpg" alt="露營 1" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (3).jpg" alt="露營 3" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20241123-24蜂三-水樂活露營區  (5).JPG" alt="露營 5" loading="lazy"><div class="gallery-item-overlay"><span>水樂活露營趣</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (2).jpg" alt="腳踏車 2" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (5).jpg" alt="腳踏車 5" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (9).jpg" alt="腳踏車 9" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (14).jpg" alt="腳踏車 14" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+        <div class="gallery-item"><img src="20250427蜂三-新屋-新竹腳踏車26km (21).jpg" alt="腳踏車 21" loading="lazy"><div class="gallery-item-overlay"><span>新竹腳踏車挑戰</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stats-grid reveal">
+      <div class="stat-item">
+        <h3><span class="count-up" data-target="3">0</span>+</h3>
+        <p>精彩活動</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="count-up" data-target="36">0</span></h3>
+        <p>珍貴照片</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="count-up" data-target="26">0</span><small>km</small></h3>
+        <p>腳踏車挑戰</p>
+      </div>
+      <div class="stat-item">
+        <h3>∞</h3>
+        <p>快樂回憶</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe" id="subscribe">
+    <div class="subscribe-content reveal">
+      <h2>加入小蜂家族 🐝</h2>
+      <p>訂閱我們的電子報，獲取最新活動資訊與精彩回顧，一起探索更多未知的冒險！</p>
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" placeholder="輸入你的 Email" required id="emailInput">
+        <button type="submit" class="btn btn-primary">訂閱</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo"><span>🐝</span> 荒野小蜂的一天</div>
+        <p>用冒險書寫成長故事。每一步都是探索，每一天都是精彩。</p>
+      </div>
+      <div>
+        <h4>活動</h4>
+        <ul>
+          <li><a href="#detail-reef">觀新藻礁探險</a></li>
+          <li><a href="#detail-camp">水樂活露營趣</a></li>
+          <li><a href="#detail-bike">腳踏車 26km</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>頁面</h4>
+        <ul>
+          <li><a href="#activities">活動紀錄</a></li>
+          <li><a href="#about">關於我們</a></li>
+          <li><a href="#gallery">相片集</a></li>
+          <li><a href="#subscribe">聯絡我們</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社群</h4>
+        <ul>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">LINE 群組</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 荒野小蜂的一天. All rights reserved.</span>
+      <span>Made with 🧡 by 蜂三團</span>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="回到頂部">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
